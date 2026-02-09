@@ -1,0 +1,77 @@
+.app {
+  max-width: 600px;
+  margin: auto;
+  padding: 2rem;
+}
+
+h1 {
+  text-align: center;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-form input,
+.task-form select {
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+.task-form button {
+  background: #1e1b4b;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task {
+  background: #eef2ff;
+  color: #1e1b4b;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task.done {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+.priority.High {
+  color: red;
+}
+.priority.Medium {
+  color: orange;
+}
+.priority.Low {
+  color: green;
+}
+
+.actions button {
+  margin-left: 8px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+}
+
+.empty {
+  text-align: center;
+}
